@@ -483,10 +483,14 @@
       "expires_at": 1795987932715
     },
     "jax-b3c4-d5e6": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 6176133943,
+      "used_at": 1795966476430,
+      "duration_hours": 6,
+      "used_by_username": "namngnana",
+      "active": true,
+      "regenerated_at": 1795966476430,
+      "expires_at": 1795988076430
     },
     "jax-f7g8-h9j2": {
       "used": false,

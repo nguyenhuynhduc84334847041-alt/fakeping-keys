@@ -473,10 +473,14 @@
       "expires_at": 1795987841909
     },
     "jax-w7x8-y9z2": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 9160154439,
+      "used_at": 1795966332715,
+      "duration_hours": 6,
+      "used_by_username": "Mrghostdev1",
+      "active": true,
+      "regenerated_at": 1795966332715,
+      "expires_at": 1795987932715
     },
     "jax-b3c4-d5e6": {
       "used": false,

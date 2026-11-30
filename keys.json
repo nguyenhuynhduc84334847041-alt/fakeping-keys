@@ -593,10 +593,14 @@
       "expires_at": 1796066426551
     },
     "jax-b7c8-d9e2": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 5147919696,
+      "used_at": 1796044878113,
+      "duration_hours": 6,
+      "used_by_username": "vip1lasvegass",
+      "active": true,
+      "regenerated_at": 1796044878113,
+      "expires_at": 1796066478113
     },
     "jax-f3g4-h5j6": {
       "used": false,

@@ -583,10 +583,14 @@
       "expires_at": 1796066418745
     },
     "jax-x3y4-z5a6": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 8684771512,
+      "used_at": 1796044826551,
+      "duration_hours": 6,
+      "used_by_username": "tloibanhack",
+      "active": true,
+      "regenerated_at": 1796044826551,
+      "expires_at": 1796066426551
     },
     "jax-b7c8-d9e2": {
       "used": false,

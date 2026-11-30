@@ -643,10 +643,14 @@
       "expires_at": 1796069635934
     },
     "jax-z3a4-b5c6": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 9293486519,
+      "used_at": 1796052289547,
+      "duration_hours": 6,
+      "used_by_username": "tkhang11",
+      "active": true,
+      "regenerated_at": 1796052289547,
+      "expires_at": 1796073889547
     },
     "jax-d7e8-f9g2": {
       "used": false,

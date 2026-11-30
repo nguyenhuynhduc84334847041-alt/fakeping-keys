@@ -493,10 +493,14 @@
       "expires_at": 1795988076430
     },
     "jax-f7g8-h9j2": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 1087968824,
+      "used_at": 1796013212001,
+      "duration_hours": 6,
+      "used_by_username": "GroupAnonymousBot",
+      "active": true,
+      "regenerated_at": 1796013212001,
+      "expires_at": 1796034812001
     },
     "jax-k3m4-n5p6": {
       "used": false,

@@ -603,10 +603,14 @@
       "expires_at": 1796066478113
     },
     "jax-f3g4-h5j6": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 8098518531,
+      "used_at": 1796047028870,
+      "duration_hours": 6,
+      "used_by_username": "jaxnguyen88",
+      "active": true,
+      "regenerated_at": 1796047028870,
+      "expires_at": 1796068628870
     },
     "jax-k7m8-n9p2": {
       "used": false,

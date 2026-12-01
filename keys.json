@@ -873,10 +873,14 @@
       "expires_at": 1796152406870
     },
     "jax-f8g9-h2j3": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 5988057049,
+      "used_at": 1796131981108,
+      "duration_hours": 6,
+      "used_by_username": "tayzung",
+      "active": true,
+      "regenerated_at": 1796131981108,
+      "expires_at": 1796153581108
     },
     "jax-k4m5-n6p7": {
       "used": false,

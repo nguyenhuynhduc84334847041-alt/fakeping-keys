@@ -743,10 +743,14 @@
       "expires_at": 1796124547495
     },
     "jax-w4x5-y6z7": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 7565045366,
+      "used_at": 1796103539206,
+      "duration_hours": 6,
+      "used_by_username": "tiendatt99",
+      "active": true,
+      "regenerated_at": 1796103539206,
+      "expires_at": 1796125139206
     },
     "jax-a8b9-c2d3": {
       "used": false,

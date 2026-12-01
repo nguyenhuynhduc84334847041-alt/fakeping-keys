@@ -673,10 +673,14 @@
       "expires_at": 1796123111180
     },
     "jax-n7p8-q9r2": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 8594733481,
+      "used_at": 1796101591040,
+      "duration_hours": 6,
+      "used_by_username": "duystone",
+      "active": true,
+      "regenerated_at": 1796101591040,
+      "expires_at": 1796123191040
     },
     "jax-s3t4-v5w6": {
       "used": false,

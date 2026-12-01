@@ -753,10 +753,14 @@
       "expires_at": 1796125139206
     },
     "jax-a8b9-c2d3": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 6775350156,
+      "used_at": 1796105737005,
+      "duration_hours": 6,
+      "used_by_username": "",
+      "active": true,
+      "regenerated_at": 1796105737005,
+      "expires_at": 1796127337005
     },
     "jax-e4f5-g6h7": {
       "used": false,

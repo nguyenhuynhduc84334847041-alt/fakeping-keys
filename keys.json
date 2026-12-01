@@ -813,10 +813,14 @@
       "expires_at": 1796135076798
     },
     "jax-c8d9-e2f3": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 8655385416,
+      "used_at": 1796115161458,
+      "duration_hours": 6,
+      "used_by_username": "Embokaiser",
+      "active": true,
+      "regenerated_at": 1796115161458,
+      "expires_at": 1796136761458
     },
     "jax-g4h5-j6k7": {
       "used": false,

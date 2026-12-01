@@ -663,10 +663,14 @@
       "expires_at": 1796122790057
     },
     "jax-h3j4-k5m6": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 9081587302,
+      "used_at": 1796101511180,
+      "duration_hours": 6,
+      "used_by_username": "tnthvnreal",
+      "active": true,
+      "regenerated_at": 1796101511180,
+      "expires_at": 1796123111180
     },
     "jax-n7p8-q9r2": {
       "used": false,

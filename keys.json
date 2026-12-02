@@ -983,10 +983,14 @@
       "expires_at": 1796208116913
     },
     "jax-f4g5-h6j7": {
-      "used": false,
-      "used_by": null,
-      "used_at": null,
-      "duration_hours": 6
+      "used": true,
+      "used_by": 8750560446,
+      "used_at": 1796186924464,
+      "duration_hours": 6,
+      "used_by_username": "Glomi13",
+      "active": true,
+      "regenerated_at": 1796186924464,
+      "expires_at": 1796208524464
     }
   }
 }

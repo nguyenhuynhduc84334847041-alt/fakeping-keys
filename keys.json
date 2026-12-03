@@ -201,9 +201,14 @@
       "expires_at": 1796326212581
     },
     "jax-s6t7-v8w9": {
-      "used": false,
+      "used": true,
       "duration_hours": 6,
-      "active": false
+      "active": true,
+      "used_by": 8324272539,
+      "used_by_username": "TranThanhdzz",
+      "used_at": 1796308246745,
+      "regenerated_at": 1796308246745,
+      "expires_at": 1796329846745
     },
     "jax-x2y3-z4a5": {
       "used": false,

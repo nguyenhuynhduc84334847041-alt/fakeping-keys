@@ -1,996 +1,504 @@
 {
   "keys": {
     "jax-a1b2-c3d4": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795370679748,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795370679748,
-      "expires_at": 1795392279748
+      "active": false
     },
     "jax-e5f6-g7h8": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795371395996,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795371395996,
-      "expires_at": 1795392995996
+      "active": false
     },
     "jax-j9k2-m3n4": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795373183528,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795373183528,
-      "expires_at": 1795394783528
+      "active": false
     },
     "jax-p5q6-r7s8": {
-      "used": true,
-      "used_by": 1087968824,
-      "used_at": 1795374345960,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "GroupAnonymousBot",
-      "active": true,
-      "regenerated_at": 1795374345960,
-      "expires_at": 1795395945960
+      "active": false
     },
     "jax-t9v2-w3x4": {
-      "used": true,
-      "used_by": 1087968824,
-      "used_at": 1795397347408,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "GroupAnonymousBot",
-      "active": true,
-      "regenerated_at": 1795397347408,
-      "expires_at": 1795418947408
+      "active": false
     },
     "jax-y5z6-a7b8": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795397397824,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795397397824,
-      "expires_at": 1795418997824
+      "active": false
     },
     "jax-c9d2-e3f4": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795397403147,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795397403147,
-      "expires_at": 1795419003147
+      "active": false
     },
     "jax-g5h6-j7k8": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795397405571,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795397405571,
-      "expires_at": 1795419005571
+      "active": false
     },
     "jax-m9n2-p3q4": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795397408007,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795397408007,
-      "expires_at": 1795419008007
+      "active": false
     },
     "jax-r5s6-t7v8": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795397414097,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795397414097,
-      "expires_at": 1795419014097
+      "active": false
     },
     "jax-w9x2-y3z4": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795401610326,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795401610326,
-      "expires_at": 1795423210326
+      "active": false
     },
     "jax-b2c3-d4e5": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795403843057,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795403843057,
-      "expires_at": 1795425443057
+      "active": false
     },
     "jax-f6g7-h8j9": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795403852909,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795403852909,
-      "expires_at": 1795425452909
+      "active": false
     },
     "jax-k2m3-n4p5": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795404533106,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795404533106,
-      "expires_at": 1795426133106
+      "active": false
     },
     "jax-q6r7-s8t9": {
-      "used": true,
-      "used_by": 8695581319,
-      "used_at": 1795407021794,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "ditmeconchotuat",
-      "active": true,
-      "regenerated_at": 1795407021794,
-      "expires_at": 1795428621794
+      "active": false
     },
     "jax-v2w3-x4y5": {
-      "used": true,
-      "used_by": 1087968824,
-      "used_at": 1795523657536,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "GroupAnonymousBot",
-      "active": true,
-      "regenerated_at": 1795523657536,
-      "expires_at": 1795545257536
+      "active": false
     },
     "jax-z6a7-b8c9": {
-      "used": true,
-      "used_by": 8952027170,
-      "used_at": 1795523787725,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "nguyennamdev",
-      "active": true,
-      "regenerated_at": 1795523787725,
-      "expires_at": 1795545387725
+      "active": false
     },
     "jax-d2e3-f4g5": {
-      "used": true,
-      "used_by": 8721358913,
-      "used_at": 1795524330780,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "beatdog999",
-      "active": true,
-      "regenerated_at": 1795524330780,
-      "expires_at": 1795545930780
+      "active": false
     },
     "jax-h6j7-k8m9": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795711305655,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795711305655,
-      "expires_at": 1795732905655
+      "active": false
     },
     "jax-n2p3-q4r5": {
-      "used": true,
-      "used_by": 1087968824,
-      "used_at": 1795711369100,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "GroupAnonymousBot",
-      "active": true,
-      "regenerated_at": 1795711369100,
-      "expires_at": 1795732969100
+      "active": false
     },
     "jax-s6t7-v8w9": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795711408652,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795711408652,
-      "expires_at": 1795733008652
+      "active": false
     },
     "jax-x2y3-z4a5": {
-      "used": true,
-      "used_by": 8520097487,
-      "used_at": 1795711513904,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1795711513904,
-      "expires_at": 1795733113904
+      "active": false
     },
     "jax-b6c7-d8e9": {
-      "used": true,
-      "used_by": 8830925635,
-      "used_at": 1795712174733,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "cc123hu",
-      "active": true,
-      "regenerated_at": 1795712174733,
-      "expires_at": 1795733774733
+      "active": false
     },
     "jax-f2g3-h4j5": {
-      "used": true,
-      "used_by": 8275550995,
-      "used_at": 1795751968428,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1795751968428,
-      "expires_at": 1795773568428
+      "active": false
     },
     "jax-k6m7-n8p9": {
-      "used": true,
-      "used_by": 8530951309,
-      "used_at": 1795754888549,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1795754888549,
-      "expires_at": 1795776488549
+      "active": false
     },
     "jax-q2r3-s4t5": {
-      "used": true,
-      "used_by": 8363368899,
-      "used_at": 1795755199580,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Jtzz_Modz",
-      "active": true,
-      "regenerated_at": 1795755199580,
-      "expires_at": 1795776799580
+      "active": false
     },
     "jax-v6w7-x8y9": {
-      "used": true,
-      "used_by": 1087968824,
-      "used_at": 1795759590734,
-      "duration_hours": 6
+      "used": false,
+      "duration_hours": 6,
+      "active": false
     },
     "jax-z2a3-b4c5": {
-      "used": true,
-      "used_by": 1087968824,
-      "used_at": 1795759725069,
-      "duration_hours": 6
+      "used": false,
+      "duration_hours": 6,
+      "active": false
     },
     "jax-d6e7-f8g9": {
-      "used": true,
-      "used_by": 8941022851,
-      "used_at": 1795759808899,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Tuaha2ib",
-      "active": true,
-      "regenerated_at": 1795759808899,
-      "expires_at": 1795781408899
+      "active": false
     },
     "jax-h2j3-k4m5": {
-      "used": true,
-      "used_by": 8944425806,
-      "used_at": 1795760484581,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1795760484581,
-      "expires_at": 1795782084581
+      "active": false
     },
     "jax-n6p7-q8r9": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795760750215,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795760750215,
-      "expires_at": 1795782350215
+      "active": false
     },
     "jax-s2t3-v4w5": {
-      "used": true,
-      "used_by": 8873509957,
-      "used_at": 1795761515311,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1795761515311,
-      "expires_at": 1795783115311
+      "active": false
     },
     "jax-x6y7-z8a9": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795762217702,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795762217702,
-      "expires_at": 1795783817702
+      "active": false
     },
     "jax-c3d4-e5f6": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795762465497,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795762465497,
-      "expires_at": 1795784065497
+      "active": false
     },
     "jax-g7h8-j9k2": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795762590150,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795762590150,
-      "expires_at": 1795784190150
+      "active": false
     },
     "jax-m3n4-p5q6": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795772893158,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795772893158,
-      "expires_at": 1795794493158
+      "active": false
     },
     "jax-r7s8-t9v2": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795774401475,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795774401475,
-      "expires_at": 1795796001475
+      "active": false
     },
     "jax-w3x4-y5z6": {
-      "used": true,
-      "used_by": 8594733481,
-      "used_at": 1795778368765,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "duystone",
-      "active": true,
-      "regenerated_at": 1795778368765,
-      "expires_at": 1795799968765
+      "active": false
     },
     "jax-a7b8-c9d2": {
-      "used": true,
-      "used_by": 8714932988,
-      "used_at": 1795782271854,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Baksknsns92",
-      "active": true,
-      "regenerated_at": 1795782271854,
-      "expires_at": 1795803871854
+      "active": false
     },
     "jax-e3f4-g5h6": {
-      "used": true,
-      "used_by": 8662716398,
-      "used_at": 1795783748964,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1795783748964,
-      "expires_at": 1795805348964
+      "active": false
     },
     "jax-j7k8-m9n2": {
-      "used": true,
-      "used_by": 6493399117,
-      "used_at": 1795796883284,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1795796883284,
-      "expires_at": 1795818483284
+      "active": false
     },
     "jax-p3q4-r5s6": {
-      "used": true,
-      "used_by": 8441617672,
-      "used_at": 1795801331678,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Userthanhdanh",
-      "active": true,
-      "regenerated_at": 1795801331678,
-      "expires_at": 1795822931678
+      "active": false
     },
     "jax-t7v8-w9x2": {
-      "used": true,
-      "used_by": 6455213072,
-      "used_at": 1795810212066,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "quochuong236",
-      "active": true,
-      "regenerated_at": 1795810212066,
-      "expires_at": 1795831812066
+      "active": false
     },
     "jax-y3z4-a7b8": {
-      "used": true,
-      "used_by": 8627037474,
-      "used_at": 1795838266499,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "haii20005",
-      "active": true,
-      "regenerated_at": 1795838266499,
-      "expires_at": 1795859866499
+      "active": false
     },
     "jax-c7d8-e9f2": {
-      "used": true,
-      "used_by": 6537689029,
-      "used_at": 1795840169947,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Thaimodez",
-      "active": true,
-      "regenerated_at": 1795840169947,
-      "expires_at": 1795861769947
+      "active": false
     },
     "jax-g3h4-j5k6": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795869984125,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795869984125,
-      "expires_at": 1795891584125
+      "active": false
     },
     "jax-m7n8-p9q2": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1795908457938,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1795908457938,
-      "expires_at": 1795930057938
+      "active": false
     },
     "jax-r3s4-t5v6": {
-      "used": true,
-      "used_by": 1087968824,
-      "used_at": 1795966241909,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "GroupAnonymousBot",
-      "active": true,
-      "regenerated_at": 1795966241909,
-      "expires_at": 1795987841909
+      "active": false
     },
     "jax-w7x8-y9z2": {
-      "used": true,
-      "used_by": 9160154439,
-      "used_at": 1795966332715,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Mrghostdev1",
-      "active": true,
-      "regenerated_at": 1795966332715,
-      "expires_at": 1795987932715
+      "active": false
     },
     "jax-b3c4-d5e6": {
-      "used": true,
-      "used_by": 6176133943,
-      "used_at": 1795966476430,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "namngnana",
-      "active": true,
-      "regenerated_at": 1795966476430,
-      "expires_at": 1795988076430
+      "active": false
     },
     "jax-f7g8-h9j2": {
-      "used": true,
-      "used_by": 1087968824,
-      "used_at": 1796013212001,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "GroupAnonymousBot",
-      "active": true,
-      "regenerated_at": 1796013212001,
-      "expires_at": 1796034812001
+      "active": false
     },
     "jax-k3m4-n5p6": {
-      "used": true,
-      "used_by": 8630325237,
-      "used_at": 1796013271112,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Tainguyen0867",
-      "active": true,
-      "regenerated_at": 1796013271112,
-      "expires_at": 1796034871112
+      "active": false
     },
     "jax-q7r8-s9t2": {
-      "used": true,
-      "used_by": 8771703331,
-      "used_at": 1796019123891,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "aryaxynk",
-      "active": true,
-      "regenerated_at": 1796019123891,
-      "expires_at": 1796040723891
+      "active": false
     },
     "jax-v3w4-x5y6": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796044020667,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796044020667,
-      "expires_at": 1796065620667
+      "active": false
     },
     "jax-z7a8-b9c2": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796044046091,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796044046091,
-      "expires_at": 1796065646091
+      "active": false
     },
     "jax-d3e4-f5g6": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796044056775,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796044056775,
-      "expires_at": 1796065656775
+      "active": false
     },
     "jax-h7j8-k9m2": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796044084109,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796044084109,
-      "expires_at": 1796065684109
+      "active": false
     },
     "jax-n3p4-q5r6": {
-      "used": true,
-      "used_by": 7890972919,
-      "used_at": 1796044230784,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796044230784,
-      "expires_at": 1796065830784
+      "active": false
     },
     "jax-s7t8-v9w2": {
-      "used": true,
-      "used_by": 8400703237,
-      "used_at": 1796044818745,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "twfnu08",
-      "active": true,
-      "regenerated_at": 1796044818745,
-      "expires_at": 1796066418745
+      "active": false
     },
     "jax-x3y4-z5a6": {
-      "used": true,
-      "used_by": 8684771512,
-      "used_at": 1796044826551,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "tloibanhack",
-      "active": true,
-      "regenerated_at": 1796044826551,
-      "expires_at": 1796066426551
+      "active": false
     },
     "jax-b7c8-d9e2": {
-      "used": true,
-      "used_by": 5147919696,
-      "used_at": 1796044878113,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "vip1lasvegass",
-      "active": true,
-      "regenerated_at": 1796044878113,
-      "expires_at": 1796066478113
+      "active": false
     },
     "jax-f3g4-h5j6": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796047028870,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796047028870,
-      "expires_at": 1796068628870
+      "active": false
     },
     "jax-k7m8-n9p2": {
-      "used": true,
-      "used_by": 8396535005,
-      "used_at": 1796047379110,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "andinh1311",
-      "active": true,
-      "regenerated_at": 1796047379110,
-      "expires_at": 1796068979110
+      "active": false
     },
     "jax-q3r4-s5t6": {
-      "used": true,
-      "used_by": 8396823234,
-      "used_at": 1796047965621,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796047965621,
-      "expires_at": 1796069565621
+      "active": false
     },
     "jax-v7w8-x9y2": {
-      "used": true,
-      "used_by": 9077397076,
-      "used_at": 1796048035934,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796048035934,
-      "expires_at": 1796069635934
+      "active": false
     },
     "jax-z3a4-b5c6": {
-      "used": true,
-      "used_by": 9293486519,
-      "used_at": 1796052289547,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "tkhang11",
-      "active": true,
-      "regenerated_at": 1796052289547,
-      "expires_at": 1796073889547
+      "active": false
     },
     "jax-d7e8-f9g2": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796101190057,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796101190057,
-      "expires_at": 1796122790057
+      "active": false
     },
     "jax-h3j4-k5m6": {
-      "used": true,
-      "used_by": 9081587302,
-      "used_at": 1796101511180,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "tnthvnreal",
-      "active": true,
-      "regenerated_at": 1796101511180,
-      "expires_at": 1796123111180
+      "active": false
     },
     "jax-n7p8-q9r2": {
-      "used": true,
-      "used_by": 8594733481,
-      "used_at": 1796101591040,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "duystone",
-      "active": true,
-      "regenerated_at": 1796101591040,
-      "expires_at": 1796123191040
+      "active": false
     },
     "jax-s3t4-v5w6": {
-      "used": true,
-      "used_by": 8102411329,
-      "used_at": 1796101741159,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "lqt83",
-      "active": true,
-      "regenerated_at": 1796101741159,
-      "expires_at": 1796123341159
+      "active": false
     },
     "jax-x7y8-z9a2": {
-      "used": true,
-      "used_by": 8801924206,
-      "used_at": 1796101892605,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Baonammdedia",
-      "active": true,
-      "regenerated_at": 1796101892605,
-      "expires_at": 1796123492605
+      "active": false
     },
     "jax-c4d5-e6f7": {
-      "used": true,
-      "used_by": 8012830148,
-      "used_at": 1796102283157,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "maihannnn",
-      "active": true,
-      "regenerated_at": 1796102283157,
-      "expires_at": 1796123883157
+      "active": false
     },
     "jax-g8h9-j2k3": {
-      "used": true,
-      "used_by": 9160154439,
-      "used_at": 1796102519600,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Mrghostdev1",
-      "active": true,
-      "regenerated_at": 1796102519600,
-      "expires_at": 1796124119600
+      "active": false
     },
     "jax-m4n5-p6q7": {
-      "used": true,
-      "used_by": 8667272752,
-      "used_at": 1796102722724,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796102722724,
-      "expires_at": 1796124322724
+      "active": false
     },
     "jax-r8s9-t2v3": {
-      "used": true,
-      "used_by": 8270598022,
-      "used_at": 1796102947495,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "chiwiq_1",
-      "active": true,
-      "regenerated_at": 1796102947495,
-      "expires_at": 1796124547495
+      "active": false
     },
     "jax-w4x5-y6z7": {
-      "used": true,
-      "used_by": 7565045366,
-      "used_at": 1796103539206,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "tiendatt99",
-      "active": true,
-      "regenerated_at": 1796103539206,
-      "expires_at": 1796125139206
+      "active": false
     },
     "jax-a8b9-c2d3": {
-      "used": true,
-      "used_by": 6775350156,
-      "used_at": 1796105737005,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796105737005,
-      "expires_at": 1796127337005
+      "active": false
     },
     "jax-e4f5-g6h7": {
-      "used": true,
-      "used_by": 8773412089,
-      "used_at": 1796106568713,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "nmq189",
-      "active": true,
-      "regenerated_at": 1796106568713,
-      "expires_at": 1796128168713
+      "active": false
     },
     "jax-j8k9-m2n3": {
-      "used": true,
-      "used_by": 8023479803,
-      "used_at": 1796110408008,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "PhongVooo",
-      "active": true,
-      "regenerated_at": 1796110408008,
-      "expires_at": 1796132008008
+      "active": false
     },
     "jax-p4q5-r6s7": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796111095446,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796111095446,
-      "expires_at": 1796132695446
+      "active": false
     },
     "jax-t8v9-w2x3": {
-      "used": true,
-      "used_by": 7699751439,
-      "used_at": 1796112114401,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "oggyWW",
-      "active": true,
-      "regenerated_at": 1796112114401,
-      "expires_at": 1796133714401
+      "active": false
     },
     "jax-y4z5-a8b9": {
-      "used": true,
-      "used_by": 8862053064,
-      "used_at": 1796113476798,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796113476798,
-      "expires_at": 1796135076798
+      "active": false
     },
     "jax-c8d9-e2f3": {
-      "used": true,
-      "used_by": 8655385416,
-      "used_at": 1796115161458,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Embokaiser",
-      "active": true,
-      "regenerated_at": 1796115161458,
-      "expires_at": 1796136761458
+      "active": false
     },
     "jax-g4h5-j6k7": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796122736083,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796122736083,
-      "expires_at": 1796144336083
+      "active": false
     },
     "jax-m8n9-p2q3": {
-      "used": true,
-      "used_by": 7179921563,
-      "used_at": 1796122904078,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796122904078,
-      "expires_at": 1796144504078
+      "active": false
     },
     "jax-r4s5-t6v7": {
-      "used": true,
-      "used_by": 8797755917,
-      "used_at": 1796123987007,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796123987007,
-      "expires_at": 1796145587007
+      "active": false
     },
     "jax-w8x9-y2z3": {
-      "used": true,
-      "used_by": 8400703237,
-      "used_at": 1796126593113,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "twfnu08",
-      "active": true,
-      "regenerated_at": 1796126593113,
-      "expires_at": 1796148193113
+      "active": false
     },
     "jax-b4c5-d6e7": {
-      "used": true,
-      "used_by": 8396823234,
-      "used_at": 1796130806870,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796130806870,
-      "expires_at": 1796152406870
+      "active": false
     },
     "jax-f8g9-h2j3": {
-      "used": true,
-      "used_by": 5988057049,
-      "used_at": 1796131981108,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "tayzung",
-      "active": true,
-      "regenerated_at": 1796131981108,
-      "expires_at": 1796153581108
+      "active": false
     },
     "jax-k4m5-n6p7": {
-      "used": true,
-      "used_by": 9077397076,
-      "used_at": 1796133653029,
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796133653029,
-      "expires_at": 1796155253029
+      "active": false
     },
-    "jax-q8r9-s2t3": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796138411771,
+    "jax-1001-a1b2": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796138411771,
-      "expires_at": 1796160011771
+      "active": false
     },
-    "jax-v4w5-x6y7": {
-      "used": true,
-      "used_by": 8873660174,
-      "used_at": 1796142385663,
+    "jax-1002-c3d4": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796142385663,
-      "expires_at": 1796163985663
+      "active": false
     },
-    "jax-z8a9-b2c3": {
-      "used": true,
-      "used_by": 8536156913,
-      "used_at": 1796144333983,
+    "jax-1003-e5f6": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "kimsudieu",
-      "active": true,
-      "regenerated_at": 1796144333983,
-      "expires_at": 1796165933983
+      "active": false
     },
-    "jax-d4e5-f6g7": {
-      "used": true,
-      "used_by": 8221296789,
-      "used_at": 1796166052411,
+    "jax-1004-g7h8": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796166052411,
-      "expires_at": 1796187652411
+      "active": false
     },
-    "jax-h8j9-k2m3": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796175941924,
+    "jax-1005-j9k0": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796175941924,
-      "expires_at": 1796197541924
+      "active": false
     },
-    "jax-n4p5-q6r7": {
-      "used": true,
-      "used_by": 8231635377,
-      "used_at": 1796183768008,
+    "jax-1006-l1m2": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "LorequanDz",
-      "active": true,
-      "regenerated_at": 1796183768008,
-      "expires_at": 1796205368008
+      "active": false
     },
-    "jax-s8t9-v2w3": {
-      "used": true,
-      "used_by": 8098518531,
-      "used_at": 1796184499512,
+    "jax-1007-n3p4": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "jaxnguyen88",
-      "active": true,
-      "regenerated_at": 1796184499512,
-      "expires_at": 1796206099512
+      "active": false
     },
-    "jax-x4y5-z6a8": {
-      "used": true,
-      "used_by": 8657751791,
-      "used_at": 1796186133288,
+    "jax-1008-q5r6": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796186133288,
-      "expires_at": 1796207733288
+      "active": false
     },
-    "jax-b8c9-d2e3": {
-      "used": true,
-      "used_by": 8845883961,
-      "used_at": 1796186516913,
+    "jax-1009-s7t8": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "",
-      "active": true,
-      "regenerated_at": 1796186516913,
-      "expires_at": 1796208116913
+      "active": false
     },
-    "jax-f4g5-h6j7": {
-      "used": true,
-      "used_by": 8750560446,
-      "used_at": 1796186924464,
+    "jax-1010-j9k0": {
+      "used": false,
       "duration_hours": 6,
-      "used_by_username": "Glomi13",
-      "active": true,
-      "regenerated_at": 1796186924464,
-      "expires_at": 1796208524464
+      "active": false
     }
   }
 }

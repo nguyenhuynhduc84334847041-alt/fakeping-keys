@@ -131,9 +131,14 @@
       "expires_at": 1796303501699
     },
     "jax-k2m3-n4p5": {
-      "used": false,
+      "used": true,
       "duration_hours": 6,
-      "active": false
+      "active": true,
+      "used_by": 8683462834,
+      "used_by_username": "userUmtMod",
+      "used_at": 1796286048121,
+      "regenerated_at": 1796286048121,
+      "expires_at": 1796307648121
     },
     "jax-q6r7-s8t9": {
       "used": false,

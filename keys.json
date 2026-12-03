@@ -41,9 +41,14 @@
       "expires_at": 1796296530289
     },
     "jax-t9v2-w3x4": {
-      "used": false,
+      "used": true,
       "duration_hours": 6,
-      "active": false
+      "active": true,
+      "used_by": 8302196959,
+      "used_by_username": "DzHaySix",
+      "used_at": 1796275169938,
+      "regenerated_at": 1796275169938,
+      "expires_at": 1796296769938
     },
     "jax-y5z6-a7b8": {
       "used": false,

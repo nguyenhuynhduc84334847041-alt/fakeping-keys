@@ -271,9 +271,14 @@
       "expires_at": 1796405925611
     },
     "jax-z2a3-b4c5": {
-      "used": false,
+      "used": true,
       "duration_hours": 6,
-      "active": false
+      "active": true,
+      "used_by": 8023479803,
+      "used_by_username": "PhongVooo",
+      "used_at": 1796393221164,
+      "regenerated_at": 1796393221164,
+      "expires_at": 1796414821164
     },
     "jax-d6e7-f8g9": {
       "used": false,

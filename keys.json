@@ -221,9 +221,14 @@
       "expires_at": 1796330367118
     },
     "jax-b6c7-d8e9": {
-      "used": false,
+      "used": true,
       "duration_hours": 6,
-      "active": false
+      "active": true,
+      "used_by": 8627037474,
+      "used_by_username": "haii20005",
+      "used_at": 1796377623254,
+      "regenerated_at": 1796377623254,
+      "expires_at": 1796399223254
     },
     "jax-f2g3-h4j5": {
       "used": false,

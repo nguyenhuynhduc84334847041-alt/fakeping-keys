@@ -331,9 +331,14 @@
       "expires_at": 1796436375587
     },
     "jax-c3d4-e5f6": {
-      "used": false,
+      "used": true,
       "duration_hours": 6,
-      "active": false
+      "active": true,
+      "used_by": 7507712803,
+      "used_by_username": "Tlatao",
+      "used_at": 1796428951396,
+      "regenerated_at": 1796428951396,
+      "expires_at": 1796450551396
     },
     "jax-g7h8-j9k2": {
       "used": false,
